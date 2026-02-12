@@ -55,8 +55,8 @@ app.listen(port, () => {
 
 ```bash
 # Install Node.js
-curl -sL https://rpm.nodesource.com/setup_18.x | sudo bash -
-sudo yum install -y nodejs
+curl -sudo yum install -y nodejssL https://rpm.nodesource.com/setup_18.x | sudo bash -
+
 
 # Deploy application
 mkdir ~/app && cd ~/app
@@ -95,10 +95,7 @@ sudo systemctl enable nginx
 **Submission Type:** GitHub Repository
 
 Create a **public** GitHub repository named `ce-lab-deploy-nodejs` containing:
-- Application code
-- Deployment script
-- Nginx configuration
-- PM2 configuration
+- 
 - Screenshots
 - README with process
 
