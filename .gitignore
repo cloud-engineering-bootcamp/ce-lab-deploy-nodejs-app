@@ -1,1 +1,6 @@
-*.pem
+*claveoreja.pem
+node_modules/
+logs/
+*.log
+.env
+.DS_Store
